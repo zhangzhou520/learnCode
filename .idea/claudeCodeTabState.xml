@@ -12,6 +12,9 @@
               <option name="cwd" value="E:\learnCode" />
               <option name="model" value="claude-sonnet-5[1m]" />
               <option name="permissionMode" value="default" />
+              <option name="claudeSupplierId" value="07340d74-6d3f-4497-9ebb-32f1ca3472b8" />
+              <option name="codexSupplierId" value="__session_supplier_unavailable__" />
+              <option name="ompApprovalMode" value="" />
             </TabSessionState>
           </value>
         </entry>
