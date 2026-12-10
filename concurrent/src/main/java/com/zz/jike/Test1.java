@@ -8,7 +8,7 @@ public class Test1 {
 
     private long count = 0;
 
-    private void add10K() {
+    private synchronized void add10K() {
         int idx = 0;
         while (idx++ < 100000000) {
             count += 1;
